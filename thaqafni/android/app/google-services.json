@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "572035784858",
+    "project_id": "thaqafni-e020a",
+    "storage_bucket": "thaqafni-e020a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572035784858:android:d44d84b9d0fecb6a38ff23",
+        "android_client_info": {
+          "package_name": "com.example.thaqafni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMfcwphVK1PI8kh2ljF7G45OS0eEOk2Fs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
